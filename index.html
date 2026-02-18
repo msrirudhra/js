@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    p::first-letter {
+        font-size: 200%;
+        color: red;
+    }
+
+    p::first-line {
+        font-weight: bold;
+        background-color: blue;
+    }
+
+    h1::before {
+        content: "this  is ";
+        color: green;
+    }
+
+    h1::after {
+        content: " let see";
+        color: orange;
+    }
+
+  p::selection {
+    background-color: yellow;
+    color: rosybrown;
+    }
+
+   li::marker {
+    color: purple;
+content:"🍂";
+   }
+
+   #flower::before {
+    content: " 🦩flower name is ";
+
+    }
+
+    p {
+     color: brown;
+    }
+
+    </style>
+
+    
+</head>
+<body>
+ <p>today </p>
+ <h1>My First Heading</h1>
+
+
+<ul>
+    <li id = "flower">lilly</li>
+    <li>lotus</li>
+    <li>rose</li>
+    
+</ul>
+</body>
+</html>
